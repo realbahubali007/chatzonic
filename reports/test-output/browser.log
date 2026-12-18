@@ -1,0 +1,76 @@
+
+> chatzonic@1.0.0 test:browser
+> node tests/browser/run.mjs
+
+
+=== desktop ===
+PASS [desktop] no horizontal overflow on sign-in (scrollWidth 1280 ≤ 1280)
+PASS [desktop] both accounts created through the UI
+PASS [desktop] A connected to the helper
+PASS [desktop] B connected to the helper
+PASS [desktop] no horizontal overflow on chat list (scrollWidth 1280 ≤ 1280)
+PASS [desktop] no horizontal overflow on add-friend modal (scrollWidth 1280 ≤ 1280)
+PASS [desktop] B received the chat request
+PASS [desktop] B sees the first message (request preview)
+PASS [desktop] A receives the reply with its quoted original
+PASS [desktop] typing indicator shows on A
+PASS [desktop] A's first message shows the blue "read" tick
+[desktop] latency A→B, press-send to DOM: n=20 median=18 ms  p90=58 ms  max=105 ms
+PASS [desktop] all 20 rapid messages arrived
+PASS [desktop] …in exactly the order they were sent, no duplicates
+PASS [desktop] no horizontal overflow on chat (scrollWidth 1280 ≤ 1280)
+PASS [desktop] B shows the inline image preview
+PASS [desktop] WebP-less browser sent the image as JPEG (file name: cz-pic-dk.jpg)
+PASS [desktop] B shows the received 2.5 MB file card
+PASS [desktop] a transfer progress bar was shown while the file was moving
+PASS [desktop] 2.5 MB file is byte-exact (sha256 f4e217437f5aa8f4… == f4e217437f5aa8f4…)
+PASS [desktop] no horizontal overflow on settings modal (scrollWidth 1280 ≤ 1280)
+PASS [desktop] settings modal is on top and fully inside the viewport
+PASS [desktop] B stays signed in after a page reload
+PASS [desktop] B's history is still there after the reload
+PASS [desktop] after the reload B reconnects and A sees B online again
+PASS [desktop] message list is pinned to the newest message (0 px from the bottom)
+PASS [desktop] A sees B go offline within 20 ms of B closing the tab (bye frame, pitfall 4)
+PASS [desktop] 5 messages written while B is offline are queued (offline note shown)
+PASS [desktop] all 5 queued messages arrived after B came back
+PASS [desktop] …in order, with no duplicates (Q1,Q2,Q3,Q4,Q5)
+PASS [desktop] A's 5 messages are marked delivered/read (read,read,read,read,read)
+
+=== phone ===
+PASS [phone] no horizontal overflow on sign-in (scrollWidth 390 ≤ 390)
+PASS [phone] both accounts created through the UI
+PASS [phone] A connected to the helper
+PASS [phone] B connected to the helper
+PASS [phone] no horizontal overflow on chat list (scrollWidth 390 ≤ 390)
+PASS [phone] no horizontal overflow on add-friend modal (scrollWidth 390 ≤ 390)
+PASS [phone] B received the chat request
+PASS [phone] B sees the first message (request preview)
+PASS [phone] A receives the reply with its quoted original
+PASS [phone] typing indicator shows on A
+PASS [phone] A's first message shows the blue "read" tick
+[phone] latency A→B, press-send to DOM: n=20 median=29 ms  p90=52 ms  max=53 ms
+PASS [phone] all 20 rapid messages arrived
+PASS [phone] …in exactly the order they were sent, no duplicates
+PASS [phone] no horizontal overflow on chat (scrollWidth 390 ≤ 390)
+PASS [phone] B shows the inline image preview
+PASS [phone] WebP-less browser sent the image as JPEG (file name: cz-pic-ph.jpg)
+PASS [phone] B shows the received 2.5 MB file card
+PASS [phone] a transfer progress bar was shown while the file was moving
+PASS [phone] 2.5 MB file is byte-exact (sha256 216853a78b08f46a… == 216853a78b08f46a…)
+PASS [phone] no horizontal overflow on settings modal (scrollWidth 390 ≤ 390)
+PASS [phone] settings modal is on top and fully inside the viewport
+PASS [phone] B stays signed in after a page reload
+PASS [phone] B's history is still there after the reload
+PASS [phone] after the reload B reconnects and A sees B online again
+PASS [phone] message list is pinned to the newest message (0 px from the bottom)
+PASS [phone] A sees B go offline within 5 ms of B closing the tab (bye frame, pitfall 4)
+PASS [phone] 5 messages written while B is offline are queued (offline note shown)
+PASS [phone] all 5 queued messages arrived after B came back
+PASS [phone] …in order, with no duplicates (Q1,Q2,Q3,Q4,Q5)
+PASS [phone] A's 5 messages are marked delivered/read (read,read,read,read,read)
+
+console problems across both runs: 0  (no console errors, warnings, failed requests or HTTP errors)
+PASS zero console errors
+
+browser e2e: 61 passed, 0 failed
+exit 0

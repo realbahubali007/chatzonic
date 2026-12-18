@@ -1,0 +1,18 @@
+
+> chatzonic@1.0.0 test:worker
+> node tests/worker/run-worker-tests.mjs
+
+workerd is up: ChatZonic matchmaker
+PASS HTTP: info, /peerjs/id, CORS preflight, discovery disabled (83 ms)
+PASS OPEN: the stock PeerJS client registers an ID (31 ms)
+PASS ID-TAKEN: a second client with the same ID and another token is refused (25 ms)
+PASS OFFER/ANSWER/CANDIDATE relay: real WebRTC data channel opens through the Worker and carries data (85 ms)
+PASS EXPIRE: dialling someone who is offline gives peer-unavailable (17 ms)
+PASS Reconnect with the SAME token replaces the old socket (peer.reconnect) (56 ms)
+PASS Zombie takeover: a dead socket is replaced by a new tab after ~12 s of silence (12734 ms)
+PASS Hibernation: after 20 s idle the Durable Object still relays (heartbeats answered automatically) (20079 ms)
+PASS Bad requests: INVALID-KEY and invalid ID are rejected cleanly (38 ms)
+PASS The Worker carries no chat content: relayed frames contain only signalling types (2 ms)
+
+worker tests: 10/10 passed
+exit 0

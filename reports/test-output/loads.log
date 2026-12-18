@@ -1,0 +1,26 @@
+
+> chatzonic@1.0.0 test:loads
+> node tests/browser/loads.mjs
+
+PASS (a) root /: app starts and shows the sign-in page (“Welcome back”)
+PASS (a) root /: every asset resolved (no 404s)
+PASS (a) root /: zero console errors
+PASS (b) sub-path /repo-name/ (dist): app starts and shows the sign-in page (“Welcome back”)
+PASS (b) sub-path /repo-name/ (dist): every asset resolved (no 404s)
+PASS (b) sub-path /repo-name/ (dist): zero console errors
+PASS (b2) sub-path /repo-name/ (docs/ folder as GitHub Pages serves it): app starts and shows the sign-in page (“Welcome back”)
+PASS (b2) sub-path /repo-name/ (docs/ folder as GitHub Pages serves it): every asset resolved (no 404s)
+PASS (b2) sub-path /repo-name/ (docs/ folder as GitHub Pages serves it): zero console errors
+PASS (c) single-file offline build via file://: app starts and shows the sign-in page (“Welcome back”)
+PASS (c) single-file offline build via file://: every asset resolved (no 404s)
+PASS (c) single-file offline build via file://: zero console errors
+PASS (c) offline file: creating an account works from file:// (IndexedDB + PBKDF2 + NaCl)
+PASS (c) offline file: lazy Settings chunk opens from file://
+PASS (c) offline file: zero console errors after sign-up (1 "no internet" WebSocket line(s) to 0.peerjs.com ignored)
+PASS (d1) source served from repo root → automatically opened the built /docs site in 145 ms (http://127.0.0.1:4204/repo-name/docs/)
+PASS (d2) source files only → on-screen explanation after 39 ms: “You are looking at the source files, not the built site”
+PASS (d2) page is not blank
+   (expected console noise in this case: 3 line(s) about the module that cannot load)
+
+load tests: 18 passed, 0 failed
+exit 0
